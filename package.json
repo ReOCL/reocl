@@ -15,7 +15,7 @@
     "format": "oxfmt"
   },
   "devDependencies": {
-    "oxfmt": "0.83.0",
-    "oxlint": "1.98.0"
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0"
   }
 }
